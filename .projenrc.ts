@@ -46,10 +46,6 @@ const project = new Project({
     config: {
       branch: 'origin/main',
       ignorePatterns: [
-        '.editorconfig',
-        '.gitattributes',
-        '.gitignore',
-        '.prettierignore',
         '.projenrc.ts',
         'CODEOWNERS',
         'beachball.config.cjs',
