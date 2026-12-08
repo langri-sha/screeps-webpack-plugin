@@ -52,7 +52,7 @@
     },
     {
       "name": "eslint",
-      "version": "10.15.0",
+      "version": "10.16.0",
       "type": "build"
     },
     {
@@ -62,7 +62,7 @@
     },
     {
       "name": "lint-staged",
-      "version": "17.6.2",
+      "version": "17.6.3",
       "type": "build"
     },
     {
@@ -82,7 +82,7 @@
     },
     {
       "name": "skills",
-      "version": "1.9.0",
+      "version": "1.10.1",
       "type": "build"
     },
     {
