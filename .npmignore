@@ -12,6 +12,7 @@ tsconfig*.json
 /pnpm-workspace.yaml
 /dagger.toml
 /dagger.lock
+/skills-lock.json
 /change/
 /coverage/
 *.tsbuildinfo
