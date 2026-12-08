@@ -13,11 +13,7 @@ tsconfig*.json
 /dagger.toml
 /dagger.lock
 /change/
-/*.config.*
-/*.json5
-/*.yaml
 /coverage/
-/dagger.*
 *.tsbuildinfo
 /fixtures/
 /scripts/
