@@ -28,7 +28,6 @@ node_modules/
 !/eslint.config.js
 !/prettier.config.js
 !/.prettierignore
-!/beachball.config.cjs
 !/.claude
 /.claude/settings.local.json
 !/.claude/settings.json
@@ -41,11 +40,12 @@ node_modules/
 !/.github/pull_request_template.md
 !/license
 !/lint-staged.config.js
-!/.npmignore
 !/pnpm-workspace.yaml
 !/.agents
 !/.config
 !/.config/wt.toml
+!/beachball.config.cjs
+!/.npmignore
 !/renovate.json5
 coverage/
 !/tsconfig.build.json
