@@ -22,6 +22,7 @@ module.exports = {
     'pnpm-workspace.yaml',
     'dagger.toml',
     'dagger.lock',
+    'skills-lock.json',
     '.projenrc.ts',
     'tsconfig.json',
     'pnpm-lock.yaml',
