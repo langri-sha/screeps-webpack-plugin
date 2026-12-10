@@ -55,7 +55,7 @@
       },
       "steps": [
         {
-          "exec": "skills experimental_sync -a claude-code -y"
+          "exec": "skills experimental_sync -a claude-code -y --include ."
         }
       ]
     },
