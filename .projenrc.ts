@@ -125,7 +125,7 @@ const project = new Project({
 
 project.gitignore.addPatterns('coverage/')
 
-project.package?.addField('packageManager', 'pnpm@12.27.0')
+project.package?.addField('packageManager', 'pnpm@12.28.0')
 
 project.package?.setScript('start', 'pnpm run -s lint; pnpm run -s test')
 project.package?.setScript('test', 'vitest run --coverage')
