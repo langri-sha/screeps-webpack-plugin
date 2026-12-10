@@ -62,7 +62,7 @@
     },
     {
       "name": "lint-staged",
-      "version": "17.6.3",
+      "version": "17.7.0",
       "type": "build"
     },
     {
