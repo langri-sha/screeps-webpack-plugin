@@ -205,8 +205,8 @@ importers:
         specifier: 0.4.11
         version: 0.4.11(prettier@3.9.9)
       '@langri-sha/projen-project':
-        specifier: 0.57.0
-        version: 0.57.0(@langri-sha/eslint-config@0.13.0(@typescript-eslint/utils@8.74.0(eslint@10.16.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@10.16.0(supports-color@8.1.1))(prettier@3.9.9)(supports-color@8.1.1)(typescript@6.0.3))(@langri-sha/lint-staged@0.9.11(eslint@10.16.0(supports-color@8.1.1))(lint-staged@17.6.3)(prettier@3.9.9))(@langri-sha/prettier@0.4.11(prettier@3.9.9))(beachball@2.66.0(typescript@6.0.3))(constructs@10.8.1)(eslint@10.16.0(supports-color@8.1.1))(husky@9.1.7)(lint-staged@17.6.3)(prettier@3.9.9)(projen@0.104.1(constructs@10.8.1))(skills@1.10.1)(typescript@6.0.3)(vitest@5.1.2)
+        specifier: 0.57.1
+        version: 0.57.1(@langri-sha/eslint-config@0.13.0(@typescript-eslint/utils@8.74.0(eslint@10.16.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@10.16.0(supports-color@8.1.1))(prettier@3.9.9)(supports-color@8.1.1)(typescript@6.0.3))(@langri-sha/lint-staged@0.9.11(eslint@10.16.0(supports-color@8.1.1))(lint-staged@17.6.3)(prettier@3.9.9))(@langri-sha/prettier@0.4.11(prettier@3.9.9))(beachball@2.66.0(typescript@6.0.3))(constructs@10.8.1)(eslint@10.16.0(supports-color@8.1.1))(husky@9.1.7)(lint-staged@17.6.3)(prettier@3.9.9)(projen@0.104.1(constructs@10.8.1))(skills@1.10.1)(typescript@6.0.3)(vitest@5.1.2)
       '@langri-sha/tsconfig':
         specifier: 3.0.0
         version: 3.0.0(typescript@6.0.3)
@@ -608,8 +608,8 @@ packages:
     peerDependencies:
       prettier: ^3.0.0
 
-  '@langri-sha/projen-project@0.57.0':
-    resolution: {integrity: sha512-tLg6gJedUp9RcEilx6PUsb39gkCAdNEDQKfU+ouWW3yyD5UD01w1AMfercC/3QQODj5HpAy38kMSxS0FnczwXw==}
+  '@langri-sha/projen-project@0.57.1':
+    resolution: {integrity: sha512-KAzJqZetyKuKxZCInIB9cjuTCgbs1vQgYwS+3GfTjUCRy4lkBqS9LdGEPReZ2pbkUM76u1Qf+xPpa6WrRzHOLA==}
     peerDependencies:
       '@babel/core': ^8.0.0
       '@changesets/cli': ^3.0.0
@@ -2572,8 +2572,8 @@ packages:
       constructs: ^10.5.0
       projen: '>=0.86.0 <1.0.0'
 
-  projen-lint-staged@0.3.26:
-    resolution: {integrity: sha512-O2We+Xc/tIrHDY1R9dSmNmcID8XcDQW39AxFh44nCIgwcl64w82/5Pk1cttHA2/CAT7xp57lVsc1M7ki+PnLdg==}
+  projen-lint-staged@0.3.27:
+    resolution: {integrity: sha512-isqFNc+XwY668GiT2Gf6bemVGtCG3o3Xm/WpALmWdZcsZRt7NYlcxun1iG2idkw8C4/HP90XeIoGzKZxmU0VTg==}
     peerDependencies:
       constructs: ^10.5.0
       projen: '>=0.86.0 <1.0.0'
@@ -2614,8 +2614,8 @@ packages:
       constructs: ^10.5.0
       projen: '>=0.86.0 <1.0.0'
 
-  projen-skills@0.3.7:
-    resolution: {integrity: sha512-GYuFbaKLPLg8WbgokLFJhjg3Bl3fVsZS/Uy25eQIehBf7tkwskpsX7rM6SHoxJGRMGvp6n5RUhlGEnbhfT5CzA==}
+  projen-skills@0.3.8:
+    resolution: {integrity: sha512-d/TyfmqOgwEfl2lGCwIWvn0mqvqKTXCURmqMsc7Vh6RMTUiWZEttyfJvQb3XCf7EODjl1iZUjD3J+JM8ghFosg==}
     peerDependencies:
       constructs: ^10.5.0
       projen: '>=0.86.0 <1.0.0'
@@ -3620,7 +3620,7 @@ snapshots:
       prettier: 3.9.9
       prettier-plugin-ini: 1.3.0
 
-  '@langri-sha/projen-project@0.57.0(@langri-sha/eslint-config@0.13.0(@typescript-eslint/utils@8.74.0(eslint@10.16.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@10.16.0(supports-color@8.1.1))(prettier@3.9.9)(supports-color@8.1.1)(typescript@6.0.3))(@langri-sha/lint-staged@0.9.11(eslint@10.16.0(supports-color@8.1.1))(lint-staged@17.6.3)(prettier@3.9.9))(@langri-sha/prettier@0.4.11(prettier@3.9.9))(beachball@2.66.0(typescript@6.0.3))(constructs@10.8.1)(eslint@10.16.0(supports-color@8.1.1))(husky@9.1.7)(lint-staged@17.6.3)(prettier@3.9.9)(projen@0.104.1(constructs@10.8.1))(skills@1.10.1)(typescript@6.0.3)(vitest@5.1.2)':
+  '@langri-sha/projen-project@0.57.1(@langri-sha/eslint-config@0.13.0(@typescript-eslint/utils@8.74.0(eslint@10.16.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@10.16.0(supports-color@8.1.1))(prettier@3.9.9)(supports-color@8.1.1)(typescript@6.0.3))(@langri-sha/lint-staged@0.9.11(eslint@10.16.0(supports-color@8.1.1))(lint-staged@17.6.3)(prettier@3.9.9))(@langri-sha/prettier@0.4.11(prettier@3.9.9))(beachball@2.66.0(typescript@6.0.3))(constructs@10.8.1)(eslint@10.16.0(supports-color@8.1.1))(husky@9.1.7)(lint-staged@17.6.3)(prettier@3.9.9)(projen@0.104.1(constructs@10.8.1))(skills@1.10.1)(typescript@6.0.3)(vitest@5.1.2)':
     dependencies:
       constructs: 10.8.1
       hosted-git-info: 10.1.1
@@ -3638,14 +3638,14 @@ snapshots:
       projen-husky: 0.3.30(constructs@10.8.1)(projen@0.104.1(constructs@10.8.1))
       projen-jest-config: 0.4.26(constructs@10.8.1)(projen@0.104.1(constructs@10.8.1))
       projen-license: 0.3.21(constructs@10.8.1)(projen@0.104.1(constructs@10.8.1))
-      projen-lint-staged: 0.3.26(constructs@10.8.1)(projen@0.104.1(constructs@10.8.1))
+      projen-lint-staged: 0.3.27(constructs@10.8.1)(projen@0.104.1(constructs@10.8.1))
       projen-lint-synthesized: 0.5.26(constructs@10.8.1)(projen@0.104.1(constructs@10.8.1))
       projen-pnpm-workspace: 0.6.2(constructs@10.8.1)(projen@0.104.1(constructs@10.8.1))
       projen-prettier: 0.4.25(constructs@10.8.1)(projen@0.104.1(constructs@10.8.1))
       projen-readme: 0.1.19(constructs@10.8.1)(projen@0.104.1(constructs@10.8.1))
       projen-renovate: 0.6.0(constructs@10.8.1)(projen@0.104.1(constructs@10.8.1))
       projen-ruff: 0.3.0(constructs@10.8.1)(projen@0.104.1(constructs@10.8.1))
-      projen-skills: 0.3.7(constructs@10.8.1)(projen@0.104.1(constructs@10.8.1))
+      projen-skills: 0.3.8(constructs@10.8.1)(projen@0.104.1(constructs@10.8.1))
       projen-swcrc: 0.2.2(constructs@10.8.1)(projen@0.104.1(constructs@10.8.1))
       projen-ty: 0.2.2(constructs@10.8.1)(projen@0.104.1(constructs@10.8.1))
       projen-typescript-config: 0.5.28(constructs@10.8.1)(projen@0.104.1(constructs@10.8.1))
@@ -5660,7 +5660,7 @@ snapshots:
       constructs: 10.8.1
       projen: 0.104.1(constructs@10.8.1)
 
-  projen-lint-staged@0.3.26(constructs@10.8.1)(projen@0.104.1(constructs@10.8.1)):
+  projen-lint-staged@0.3.27(constructs@10.8.1)(projen@0.104.1(constructs@10.8.1)):
     dependencies:
       constructs: 10.8.1
       projen: 0.104.1(constructs@10.8.1)
@@ -5695,7 +5695,7 @@ snapshots:
       constructs: 10.8.1
       projen: 0.104.1(constructs@10.8.1)
 
-  projen-skills@0.3.7(constructs@10.8.1)(projen@0.104.1(constructs@10.8.1)):
+  projen-skills@0.3.8(constructs@10.8.1)(projen@0.104.1(constructs@10.8.1)):
     dependencies:
       constructs: 10.8.1
       projen: 0.104.1(constructs@10.8.1)
