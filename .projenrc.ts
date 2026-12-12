@@ -57,7 +57,7 @@ const project = new Project({
     '*': '@langri-sha',
   },
   dagger: {
-    engineVersion: 'v1.0.0-beta.31',
+    engineVersion: 'v1.0.0-beta.32',
     workspace: {
       ignore: ['**/coverage'],
     },
