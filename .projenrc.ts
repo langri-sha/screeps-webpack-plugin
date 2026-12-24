@@ -38,7 +38,7 @@ const project = new Project({
       '@vitest/coverage-v8@5.1.2',
       'memfs@^4.80.0',
       'vitest@5.1.2',
-      'webpack@5.114.1',
+      'webpack@5.114.2',
     ],
     peerDeps: ['webpack@^5.0.0'],
   },
