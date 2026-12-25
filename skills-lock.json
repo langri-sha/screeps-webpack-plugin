@@ -1,21 +1,23 @@
 {
-  "version": 1,
   "skills": {
     "create-commit": {
-      "source": "langri-sha/skills",
-      "ref": "v1.1.0",
-      "sourceType": "github",
+      "commit": "be987215a53711a3c77e36672751332504b2050e",
+      "computedHash": "3fcf2086ef9cd547a78bcaa489836d0bde40adc47adf7c1ea497121b79624300",
+      "ref": "v1.2.0",
       "skillPath": "create-commit/SKILL.md",
-      "computedHash": "2d9aeabbae32449a4ef1360791ec7cf1918a925d9843717ef7b4be0eb29e036a",
+      "source": "langri-sha/skills",
+      "sourceType": "github",
       "via": "."
     },
     "create-pr": {
-      "source": "langri-sha/skills",
-      "ref": "v1.1.0",
-      "sourceType": "github",
+      "commit": "be987215a53711a3c77e36672751332504b2050e",
+      "computedHash": "137034f8d565a24aa4042e85ccb16d04a071db4f36305fc2675c978f30362e5a",
+      "ref": "v1.2.0",
       "skillPath": "create-pr/SKILL.md",
-      "computedHash": "fe92d3af8dd2faad1030e50f97d95854630f1d3d48ed033869813043489b5c6f",
+      "source": "langri-sha/skills",
+      "sourceType": "github",
       "via": "."
     }
-  }
+  },
+  "version": 2
 }
