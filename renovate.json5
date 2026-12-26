@@ -22,6 +22,14 @@
       allowedVersions: '^24',
     },
     {
+      description: 'A newer Node.js release within a major raises the minimum of the project, so wait to be asked',
+      groupName: 'Minimum Node.js version',
+      groupSlug: 'min-node-version',
+      matchDepTypes: ['minNodeVersion'],
+      matchUpdateTypes: ['minor', 'patch'],
+      dependencyDashboardApproval: true,
+    },
+    {
       description: 'Versions owned by @langri-sha/projen-project. Declare the dependency in `.projenrc.ts` to manage it here instead',
       matchManagers: ['npm'],
       matchPackageNames: [
@@ -68,11 +76,11 @@
   customManagers: [
     {
       customType: 'regex',
-      datasourceTemplate: 'node',
+      datasourceTemplate: 'node-version',
       depNameTemplate: 'node',
       versioningTemplate: 'node',
-      currentValueTemplate: '>= {{currentValue}}',
-      managerFilePatterns: ['/\\.?projen.*.(js|cjs|mjs|ts|mts|cts)$/'],
+      depTypeTemplate: 'minNodeVersion',
+      managerFilePatterns: ['/(^|/)\\.?projenrc\\.(js|cjs|mjs|ts|mts|cts)$/'],
       matchStrings: ["minNodeVersion:\\s*'(?<currentValue>[^']+)'"],
     },
     {
