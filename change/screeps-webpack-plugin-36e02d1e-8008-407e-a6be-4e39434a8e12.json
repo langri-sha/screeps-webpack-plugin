@@ -1,0 +1,7 @@
+{
+  "type": "none",
+  "comment": "Update the projen preset to 0.58.1",
+  "packageName": "screeps-webpack-plugin",
+  "email": "filip.dupanovic@gmail.com",
+  "dependentChangeType": "none"
+}
