@@ -72,6 +72,11 @@
       matchPackageNames: ['screeps-modules'],
       minimumReleaseAge: null,
     },
+    {
+      matchDepTypes: ['minNodeVersion'],
+      matchUpdateTypes: ['major'],
+      enabled: false,
+    },
   ],
   customManagers: [
     {

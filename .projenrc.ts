@@ -99,6 +99,11 @@ const project = new Project({
         matchPackageNames: ['screeps-modules'],
         minimumReleaseAge: null,
       },
+      {
+        matchDepTypes: ['minNodeVersion'],
+        matchUpdateTypes: ['major'],
+        enabled: false,
+      },
     ],
   },
   typeScriptConfig: {
