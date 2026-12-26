@@ -12,32 +12,32 @@ source = "dagger.io/js/eslint"
 
   [modules.eslint.settings]
   packageManager = "pnpm"
-  baseImageAddress = "node:24-slim"
+  baseImageAddress = "node:26-slim"
 
 [modules.prettier]
 source = "dagger.io/js/prettier"
 
   [modules.prettier.settings]
   packageManager = "pnpm"
-  baseImageAddress = "node:24-slim"
+  baseImageAddress = "node:26-slim"
 
 [modules.ci]
-source = "github.com/langri-sha/dagger/ci@v2.5.0"
+source = "github.com/langri-sha/dagger/ci@v2.9.1"
 
   [modules.ci.generate]
   skip = [ "projen" ]
 
 [modules.projen]
-source = "github.com/langri-sha/dagger/projen@v2.5.0"
+source = "github.com/langri-sha/dagger/projen@v2.9.1"
 
 [modules.typescript]
-source = "github.com/langri-sha/dagger/typescript@v2.5.0"
+source = "github.com/langri-sha/dagger/typescript@v2.9.1"
 
 [modules.vitest]
-source = "github.com/langri-sha/dagger/vitest@v2.5.0"
+source = "github.com/langri-sha/dagger/vitest@v2.9.1"
 
 [modules.beachball]
-source = "github.com/langri-sha/dagger/beachball@v2.5.0"
+source = "github.com/langri-sha/dagger/beachball@v2.9.1"
 
 [modules.actionlint]
-source = "github.com/langri-sha/dagger/actionlint@v2.5.0"
+source = "github.com/langri-sha/dagger/actionlint@v2.9.1"
